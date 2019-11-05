@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "author": "Augustine Emeka",
   "license": "ISC",
@@ -16,6 +16,6 @@
     "ejs": "^2.6.1",
     "express": "^4.16.4",
     "express-session": "^1.16.1",
-    "mongoose": "^5.5.5"
+    "mongoose": "^5.7.5"
   }
 }
